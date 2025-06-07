@@ -8,4 +8,4 @@
 
 [CIE Internal Architecture Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Internal-Architecture-Reference)
 
-[Emergent Intelligence](https://github.com/edsponsler/cie-adk/wiki/Emergent-Intelligence:-A-Framework-for-Multi-Agent-Systems-Inspired-by-Minsky's-Society-of-Mind)
+[Emergent Intelligence](https://github.com/edsponsler/cie-adk/wiki/Emergent-Intelligence)
