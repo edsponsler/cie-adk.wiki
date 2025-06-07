@@ -8,6 +8,6 @@
 
 [CIE Core Internal Architecture Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Internal-Architecture-Reference)
 
-## Background Documents
+## Background
 
 [Emergent Intelligence](https://github.com/edsponsler/cie-adk/wiki/Emergent-Intelligence)
