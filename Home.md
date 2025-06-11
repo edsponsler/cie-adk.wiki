@@ -10,6 +10,8 @@
 
 ## Reference
 
+[CIE decon/data-analysis Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/decon/data_analysis/ARCHITECTURE.md)
+
 [CIE Core Internal Architecture Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Internal-Architecture-Reference)
 
 ## Background
