@@ -1,4 +1,4 @@
-# **Collaborative Insight Engine (CIE): Internal Architecture Reference**
+# **Collaborative Insight Engine (CIE): Architecture Reference**
 
 [Narrative Version]
 
