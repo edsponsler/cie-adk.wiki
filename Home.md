@@ -8,12 +8,16 @@
 
 [Branch decon/data-analysis](https://github.com/edsponsler/cie-adk/wiki/Lessons-Learned-from-Branch-decon-data-analysis)
 
-## References
+## Narrative References
+
+[CIE Architecture Reference - Narrative](https://github.com/edsponsler/cie-adk/wiki/CIE-Architecture-Reference-Narrative)
+
+## Technical References
 
 [CIE main Architecture Reference](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
 
 [CIE decon/data-analysis Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/decon/data_analysis/ARCHITECTURE.md)
 
-## Background
+## Vision and Inspiration
 
 [Emergent Intelligence](https://github.com/edsponsler/cie-adk/wiki/Emergent-Intelligence)
