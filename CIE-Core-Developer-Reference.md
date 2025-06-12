@@ -1,6 +1,4 @@
-# **Collaborative Insight Engine (CIE): Architecture Reference**
-
-[Narrative Version]
+# **Collaborative Insight Engine (CIE) Developer Reference**
 
 ## **1\. Introduction to the Collaborative Insight Engine (CIE)**
 
