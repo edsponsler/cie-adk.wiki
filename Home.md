@@ -8,11 +8,9 @@
 
 [Branch decon/data-analysis](https://github.com/edsponsler/cie-adk/wiki/Lessons-Learned-from-Branch-decon-data-analysis)
 
-## Narrative References
-
-[CIE Architecture Reference - Narrative](https://github.com/edsponsler/cie-adk/wiki/CIE-Architecture-Reference-Narrative)
-
 ## Technical References
+
+[CIE Core Developer Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Core-Developer-Reference)
 
 [CIE main Architecture Reference](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
 
