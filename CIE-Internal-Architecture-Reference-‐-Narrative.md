@@ -1,5 +1,7 @@
 # **Collaborative Insight Engine (CIE): Internal Architecture Reference**
 
+[Narrative Version]
+
 ## **1\. Introduction to the Collaborative Insight Engine (CIE)**
 
 The Collaborative Insight Engine (CIE) is a sophisticated platform engineered to generate comprehensive reports in response to user-submitted queries. Its fundamental design revolves around the orchestration of multiple specialized Artificial Intelligence (AI) agents, each contributing a distinct capability to the overall report generation process. This document provides an exhaustive reference to CIE's internal architecture, intended for developers tasked with its maintenance and future enhancement. The tutorial materials, including a README.md file and associated Python scripts, form the basis for understanding CIE's construction and operational flow \[User Query\].
