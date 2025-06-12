@@ -8,11 +8,11 @@
 
 [Branch decon/data-analysis](https://github.com/edsponsler/cie-adk/wiki/Lessons-Learned-from-Branch-decon-data-analysis)
 
-## Reference
+## References
+
+[CIE main Architecture Reference](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
 
 [CIE decon/data-analysis Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/decon/data_analysis/ARCHITECTURE.md)
-
-[CIE Core Internal Architecture Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Internal-Architecture-Reference)
 
 ## Background
 
