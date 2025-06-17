@@ -45,36 +45,28 @@ This hybrid architecture achieves the best of both worlds:
 The final architecture demonstrates how the new, deconstructed agency integrates seamlessly into the existing CIE flow. The CoordinatorAgent\_v1 delegates to a simple DataAnalysisSpecialist\_v2, which acts as an "adapter" to the deterministic Python orchestrator.
 
 ```mermaid
-graph TD
-    subgraph "One-Time Preparation Workflow (Admin Task)"
-        A["Admin Developer"] -- runs script --> B("BookPreparationCoordinator_v1 Agent");
-        B -- uses --> C["GCS Tool (Read Novel)"];
-        B -- uses --> D["Translation Tool (Modernize Text)"];
-        B -- uses --> E["GCS Tool (Write Prepared JSON)"];
-        C -- reads from --> F[("GCS Bucket")];
-        E -- writes to --> F;
+graph TD  
+    subgraph "Main CIE Application"  
+        A["CIE CoordinatorAgent_v1 (LLM Agent)"]  
+        B["Agent Status Board (Firestore)"]  
+        A -- Posts/Reads High-Level Status --> B  
     end
 
-    subgraph "Real-Time User Interaction Workflow"
-        direction LR
-        G["User on Web UI"] -- reads --> H["Rendered Novel"];
-        F -- loaded into --> H;
-        G -- clicks Fun Facts --> I["Flask (app.py)"];
-        I -- invokes --> J("FunFactCoordinator_v1 Agent");
-        J -- calls tool --> K["FunFactOrchestrator Tool (Python)"];
-        K <--> L[("Firestore Micro-Task Board")];
-        K -- calls functions --> M["Fun Fact Generators"];
-        M -- uses --> N["Vertex AI API"];
-        L -- returns aggregated facts --> K;
-        K -- returns JSON --> J;
-        J -- returns JSON --> I;
-        I -- sends JSON to --> G;
-    end
-
-
-    style F fill:#f9f,stroke:#333,stroke-width:2px
-    style L fill:#f9f,stroke:#333,stroke-width:2px
-    style N fill:#f9f,stroke:#333,stroke-width:2px
+    subgraph "Data Analysis Agency (decon/data-analysis)"  
+        C["DataAnalysisSpecialist_v2 (Adapter Agent)"]  
+        D["run_data_analysis_agency_tool (ADK FunctionTool)"]  
+        E["orchestrator.py (Python Function)"]  
+        F["Micro-Agent Library (Python Functions)"]  
+        G["Micro-Task Board (Firestore)"]  
+          
+        C -- "Calls Tool" --> D  
+        D -- "Executes" --> E  
+        E -- "Calls Simple Functions" --> F  
+        E -- "Posts/Reads Granular Tasks" --> G  
+    end  
+      
+    A -- "Delegates Analysis Task (AgentTool Call)" --> C  
+    C -- "Returns Final Analysis" --> A
 ```
 
 ## ---
