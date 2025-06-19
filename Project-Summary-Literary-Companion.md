@@ -6,7 +6,7 @@ Welcome, judges\! This page outlines our submission for the Agent Development Ki
 
 ## **Quick Links**
 
-* **Hosted Project URL:** \[Link to your deployed Cloud Run application\]  
+* **Hosted Project URL:** \[[The Literary Companion](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion)\]  
 * **Demonstration Video (2:55):** \[Link to your YouTube/Vimeo demonstration video\]  
 * **Public Code Repository:** [https://github.com/edsponsler/cie-adk](https://github.com/edsponsler/cie-adk) (specifically the feature/literary-companion branch)
 
