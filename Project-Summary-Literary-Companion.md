@@ -7,6 +7,7 @@ Welcome, judges\! This page outlines our submission for the Agent Development Ki
 ## **Quick Links**
 
 * **Hosted Project URL:** \[[The Literary Companion](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion)\]  
+[NOTE: It will take about 30 seconds to load the initial page and about 60 seconds to load the Fun Facts. Please BE PATIENT.]
 * **Demonstration Video (2:55):** \[Link to your YouTube/Vimeo demonstration video\]  
 * **Public Code Repository:** [https://github.com/edsponsler/cie-adk](https://github.com/edsponsler/cie-adk) (specifically the feature/literary-companion branch)
 
