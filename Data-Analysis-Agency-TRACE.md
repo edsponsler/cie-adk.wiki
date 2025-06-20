@@ -1,3 +1,4 @@
+```
 (.venv) ed@edsbox:~/projects/cie-adk$ python app.py
 StatusBoardTool (updater and reader) defined with Optional typing and datetime serialization.
 SearchTool (simple_web_search - REAL with scraping) defined.
@@ -151,3 +152,4 @@ Warning: there are non-text parts in the response: ['function_call'], returning 
 --- Tool: update_status called by CoordinatorAgent_v1 for session session_25787d64-50e0-4c7b-9cb4-fe0290b2eb62, task main_report_task_hubble_hst with status completed_formatting_coordination ---
 --- Tool: Status updated successfully for entry_id: main_report_task_hubble_hst (Task ID: main_report_task_hubble_hst) ---
 127.0.0.1 - - [20/Jun/2025 07:25:15] "POST /process HTTP/1.1" 200 -
+```
