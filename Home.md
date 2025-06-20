@@ -8,7 +8,7 @@
 
 ## Project Deep Dives
 
-[Data Analysis Agency Deep Dive](https://github.com/edsponsler/cie-adk/wiki/Data-Analysis-Agency-Deep-Dive)
+[Data Analysis Agency Deep Dive](https://github.com/edsponsler/cie-adk/wiki/Data-Analysis-Agency-Deep-Dive) | [Example TRACE](https://github.com/edsponsler/cie-adk/wiki/Data-Analysis-Agency-TRACE)
 
 ## Tutorial
 
