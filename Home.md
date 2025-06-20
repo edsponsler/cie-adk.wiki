@@ -6,6 +6,10 @@
 
 [CIE Feature: The Literary Companion](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Literary-Companion)
 
+## Project Deep Dives
+
+[Data Analysis Agency Deep Dive](https://github.com/edsponsler/cie-adk/wiki/Data-Analysis-Agency-Deep-Dive)
+
 ## Tutorial
 
 [CIE Core Tutorial](https://github.com/edsponsler/cie-adk/blob/main/README.md)
