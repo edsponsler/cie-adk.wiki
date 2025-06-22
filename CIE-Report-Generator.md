@@ -1,6 +1,6 @@
 **Feature Summary: CIE Report Generator**
 
-* **Hosted Project URL:** [https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion)  
+* **Hosted Project URL:** [https://cie-public-ui-lit-comp-101812905250.us-central1.run.app](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app)  
 * **Public Code Repository:** [https://github.com/edsponsler/cie-adk/tree/decon/data-analysis](https://github.com/edsponsler/cie-adk/tree/decon/data-analysis)  
 * **Demonstration Video:** \[Link to your YouTube/Vimeo demonstration video\]
 
