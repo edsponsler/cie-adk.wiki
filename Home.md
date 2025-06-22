@@ -1,10 +1,10 @@
-# Welcome to the CIE GitHub Repository
+# Welcome to the Collaborative Insight Engine (CIE)
 
 ## CIE Feature Summaries
 
 [CIE Report Generator](https://github.com/edsponsler/cie-adk/wiki/Feature-Report-Generator)
 
-[CIE Feature: The Literary Companion](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Literary-Companion)
+[CIE Literary Companion](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Literary-Companion)
 
 ## Project Deep Dives
 
