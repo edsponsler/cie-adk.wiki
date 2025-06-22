@@ -18,9 +18,9 @@
 
 [CIE Core Developer Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Core-Developer-Reference)
 
-[CIE Report Generator Architecture Reference](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
+[CIE Report Generator Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/ARCHITECTURE.md)
 
-[CIE Literary Companion Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/decon/data_analysis/ARCHITECTURE.md)
+[CIE Literary Companion Architecture Reference](https://github.com/edsponsler/cie-adk/blob/feature/literary-companion/ARCHITECTURE.md)
 
 ## Vision and Inspiration
 
