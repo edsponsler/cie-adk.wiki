@@ -1,8 +1,8 @@
 # Welcome to the CIE GitHub Repository
 
-## Project Summaries
+## CIE Feature Summaries
 
-[CIE Deconstruction: The Data Analysis Agency](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Data-Analysis-Agency)
+[CIE Report Generator](https://github.com/edsponsler/cie-adk/wiki/Feature-Report-Generator)
 
 [CIE Feature: The Literary Companion](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Literary-Companion)
 
