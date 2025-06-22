@@ -2,7 +2,7 @@
 
 ## CIE Feature Summaries
 
-[CIE Report Generator](https://github.com/edsponsler/cie-adk/wiki/Feature-Report-Generator)
+[CIE Report Generator](https://github.com/edsponsler/cie-adk/wiki/CIE-Report-Generator)
 
 [CIE Literary Companion](https://github.com/edsponsler/cie-adk/wiki/CIE-Literary-Companion)
 
