@@ -6,17 +6,13 @@
 
 [CIE Literary Companion](https://github.com/edsponsler/cie-adk/wiki/CIE-Literary-Companion)
 
-## Project Deep Dives
-
 ## Tutorial
 
-[CIE Core Tutorial](https://github.com/edsponsler/cie-adk/blob/main/README.md)
-
-## Lessons Learned
+[CIE Core Tutorial](https://github.com/edsponsler/cie-adk/blob/main/TUTORIAL.md)
 
 ## Technical References
 
-[CIE Core Developer Reference](https://github.com/edsponsler/cie-adk/wiki/CIE-Core-Developer-Reference)
+[CIE Core Developer Reference](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
 
 [CIE Report Generator Architecture Reference](https://github.com/edsponsler/cie-adk/blob/decon/data-analysis/ARCHITECTURE.md)
 
