@@ -2,8 +2,8 @@
 
 The CIE Literary Companion is a sophisticated, multi-agent system designed to enrich the experience of reading classic literature. Built as a new module for the Collaborative Insight Engine (CIE) platform, it leverages the Google Agent Development Kit (ADK) to deliver a seamless, interactive, and context-aware reading environment.
 
-* **Hosted Project URL:** \[Link to your deployed Cloud Run application\]  
-* **Public Code Repository:** [https://github.com/edsponsler/cie-adk](https://github.com/edsponsler/cie-adk) (see the feature/literary-companion branch)  
+* **Hosted Project URL:** [https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion)  
+* **Public Code Repository:** [https://github.com/edsponsler/cie-adk/tree/feature/literary-companion](https://github.com/edsponsler/cie-adk/tree/feature/literary-companion)  
 * **Demonstration Video:** \[Link to your YouTube/Vimeo demonstration video\]
 
 ## ---
