@@ -4,7 +4,7 @@
 
 [CIE Report Generator](https://github.com/edsponsler/cie-adk/wiki/Feature-Report-Generator)
 
-[CIE Literary Companion](https://github.com/edsponsler/cie-adk/wiki/Project-Summary-Literary-Companion)
+[CIE Literary Companion](https://github.com/edsponsler/cie-adk/wiki/CIE-Literary-Companion)
 
 ## Project Deep Dives
 
