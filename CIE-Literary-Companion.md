@@ -1,6 +1,6 @@
 **CIE Literary Companion**
 
-The CIE Literary Companion is a sophisticated, multi-agent system designed to enrich the experience of reading classic literature. Built as a new module for the Collaborative Insight Engine (CIE) platform, it leverages the Google Agent Development Kit (ADK) to deliver a seamless, interactive, and context-aware reading environment.
+The CIE Literary Companion is a sophisticated, multi-agent system designed to enrich the experience of reading classic literature. It leverages the Google Agent Development Kit (ADK) to deliver a seamless, interactive, and context-aware reading environment.
 
 * Project Submitted for the Google ADK Hackathon 2025 | #adkhackathon
 * **Category:** Content Creation and Generation 
