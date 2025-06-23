@@ -7,7 +7,7 @@ The CIE Literary Companion is a sophisticated, multi-agent system designed to en
 * **Hosted Project URL:** [https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion](https://cie-public-ui-lit-comp-101812905250.us-central1.run.app/literary_companion)  
 * **Public Code Repository:** [https://github.com/edsponsler/cie-adk/tree/feature/literary-companion](https://github.com/edsponsler/cie-adk/tree/feature/literary-companion) | First commit: May 17, 2025
 * **Architecture Diagram:** See below!
-* **Architecture Reference:** [https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md](https://github.com/edsponsler/cie-adk/blob/main/ARCHITECTURE.md)
+* **Architecture Reference:** [https://github.com/edsponsler/cie-adk/blob/6371dea5a6f8864ffd4acb405394fcc22be707cb/ARCHITECTURE.md](https://github.com/edsponsler/cie-adk/blob/6371dea5a6f8864ffd4acb405394fcc22be707cb/ARCHITECTURE.md)
 * **Public YouTube Video:** [YouTube Video](https://youtu.be/X0jWINJ10zk)
 * **Functionality:** The scripts and app runs as shown in the video.
 * **Bonus Point A:** The Library Companion leverages several Google Cloud technologies: Google ADK, Google Cloud Vertex AI, Google Cloud Storage, and Google Cloud Firestore
