@@ -11,7 +11,7 @@ The CIE Literary Companion is a sophisticated, multi-agent system designed to en
 * **Public YouTube Video:** [YouTube Video](https://youtu.be/X0jWINJ10zk)
 * **Functionality:** The scripts and app runs as shown in the video.
 * **Bonus Point A:** The Library Companion leverages several Google Cloud technologies: Google ADK, Google Cloud Vertex AI, Google Cloud Storage, and Google Cloud Firestore
-* **Bonus Point B:** How to Build Article [https://github.com/edsponsler/cie-adk/blob/feature/literary-companion/README.md](https://github.com/edsponsler/cie-adk/blob/feature/literary-companion/README.md)
+* **Bonus Point B:** How to Build Article [https://edsponsler.medium.com/bulding-the-literary-companion-77b4cf8eaf63](https://edsponsler.medium.com/bulding-the-literary-companion-77b4cf8eaf63)
 * **Third-Party Integrations:** The text of Chapter 1 of 'Moby Dick; or, The Whale' was sourced from Project Gutenberg ([www.gutenberg.org](http://www.gutenberg.org/)).
 
 ## ---
